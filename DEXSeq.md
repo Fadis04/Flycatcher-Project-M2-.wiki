@@ -1,0 +1,1 @@
+Detecting differential usage of exons from RNA-seq data ©(Alejandro Reyes et al) 2012 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3460195/
